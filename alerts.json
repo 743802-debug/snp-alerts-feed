@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "source": "demo",
-  "updated_at": "2026-12-26T15:50:00+00:00",
+  "source": "donationalerts",
+  "updated_at": "2026-12-26T16:01:42+00:00",
   "items": [
     {
-      "id": "demo-1",
-      "username": "Mira",
+      "id": "196364386",
+      "username": "Алекс",
       "amount": 100,
       "currency": "RUB",
-      "message": "Привет!",
-      "created_at": ""
+      "message": "Спасибо",
+      "created_at": "2026-12-26 14:11:48"
     },
     {
-      "id": "demo-2",
-      "username": "Alex",
-      "amount": 250,
+      "id": "196365738",
+      "username": "Алекс",
+      "amount": 1231,
       "currency": "RUB",
-      "message": "На кофе",
-      "created_at": ""
+      "message": "Это тестовое сообщение длинное Оставьте поле пустым, чтобы добавить сообщение за текущую дату и время",
+      "created_at": "2026-12-26 14:33:11"
     }
   ]
 }
