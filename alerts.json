@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "source": "demo",
+  "updated_at": "2026-12-26T15:50:00+00:00",
+  "items": [
+    {
+      "id": "demo-1",
+      "username": "Mira",
+      "amount": 100,
+      "currency": "RUB",
+      "message": "Привет!",
+      "created_at": ""
+    },
+    {
+      "id": "demo-2",
+      "username": "Alex",
+      "amount": 250,
+      "currency": "RUB",
+      "message": "На кофе",
+      "created_at": ""
+    }
+  ]
+}
